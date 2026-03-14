@@ -1,0 +1,7 @@
+{
+    "python.defaultInterpreterPath": "./backend/python_agent_service/venv/Scripts/python.exe",
+    "python.analysis.extraPaths": [
+        "./backend/python_agent_service/venv/Lib/site-packages",
+        "./backend/python_agent_service"
+    ]
+}

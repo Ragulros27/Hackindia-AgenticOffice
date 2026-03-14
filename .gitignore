@@ -1,0 +1,6 @@
+venv/
+backend/python_agent_service/venv/
+__pycache__/
+*.pyc
+.env
+node_modules/
